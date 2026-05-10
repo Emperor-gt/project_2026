@@ -1,0 +1,10 @@
+{
+  "model_name": "Optimized Gradient Boosting",
+  "model_type": "GradientBoostingRegressor",
+  "training_date": "2026-04-26 11:01:11",
+  "test_r2": 0.9456226229875504,
+  "test_rmse": 7.988268423294824,
+  "test_mae": 4.858530150223613,
+  "n_features": 20,
+  "training_samples": 800
+}
